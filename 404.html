@@ -1,0 +1,23 @@
+---
+permalink: /404.html
+---
+{%- comment -%}
+  GitHub Pages serves this for any unknown path. Old post-shaped paths (/2024/...) go to the new blog,
+  everything else to the home page.
+{%- endcomment -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting to https://gusdecool.com/</title>
+  <link rel="canonical" href="https://gusdecool.com/">
+  <script>
+    // Old post URLs look like /YYYY/MM/DD/slug.html; send those to the blog index.
+    location.replace(/^\/\d{4}\//.test(location.pathname) ? "https://gusdecool.com/blog" : "https://gusdecool.com/");
+  </script>
+  <meta http-equiv="refresh" content="0; url=https://gusdecool.com/">
+</head>
+<body>
+  <p>This page has moved to <a href="https://gusdecool.com/">https://gusdecool.com/</a>.</p>
+</body>
+</html>

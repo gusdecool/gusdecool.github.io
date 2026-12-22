@@ -1,3 +1,6 @@
+---
+layout: redirect
+---
 Hi, thank you for visiting my blog.
 
 I'm a technical lead engineer, API integrator, aggregator enginer, AI native developer & AWS Cloud architect.
