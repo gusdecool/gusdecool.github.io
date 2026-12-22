@@ -61,6 +61,8 @@ defaults:
       path: ""
     values:
       image: /image/avatar.jpg
+      # The blog moved to https://gusdecool.com; every page is a redirect (see _layouts/redirect.html).
+      layout: redirect
   - scope:
       path: ""
       type: post
@@ -70,4 +72,4 @@ defaults:
       path: ""
       type: portfolio
     values:
-      layout: portfolio
+      layout: redirect

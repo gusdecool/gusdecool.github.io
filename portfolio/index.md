@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: redirect
 title: Portfolio
 tags: [portfolio, experience]
 excerpt: "Portfolio list."
